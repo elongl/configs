@@ -106,3 +106,6 @@ srv() {
     tmux select-layout -t "$win_index" even-vertical
   fi
 }
+
+# Google Cloud CLI
+source "$HOME/apps/google-cloud-sdk/path.zsh.inc"

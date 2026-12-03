@@ -48,7 +48,8 @@
 
 #### Raycast
 
-- Disable all defaults; keep only Applications and Clipboard History.
+- Keep only Applications, Clipboard History, Calculator, and System Settings enabled.
+- Disable all other extensions.
 
 ### macOS
 
